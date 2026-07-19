@@ -1,0 +1,5 @@
+.ipynb_checkpoints/
+__pycache__/
+venv/
+.env
+*.csv  # Aktifkan ini jika file data Anda terlalu besar (>100MB)
